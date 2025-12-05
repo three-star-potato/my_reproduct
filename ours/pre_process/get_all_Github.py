@@ -8,7 +8,6 @@ import datetime
 results = []
 # Github API token
 TOKEN = 'github_token_fake'
-# ToKEN = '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'
 # Github API URL
 URL = 'https://api.github.com/search/repositories'
 
